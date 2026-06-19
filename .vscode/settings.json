@@ -1,0 +1,15 @@
+{
+  "java.autobuild.enabled": true,
+  "java.project.sourcePaths": [
+    "."
+  ],
+  "java.project.outputPath": "bin",
+  "java.project.resourceFilters": [
+    "bin",
+    ".git",
+    ".vscode"
+  ],
+  "java.project.referencedLibraries": [
+    "javafx-sdk/lib-app/*.jar"
+  ]
+}
